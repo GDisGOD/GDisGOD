@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title">
+<title id="title">ECHO · Build things worth keeping</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161927"/><stop offset="1" stop-color="#3a1724"/></linearGradient><linearGradient id="line"><stop stop-color="#fe7865"/><stop offset="1" stop-color="#ffc470"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#f5b5a5" opacity=".1"/></pattern></defs>
+<rect x="1" y="1" width="998" height="258" rx="24" fill="url(#bg)" stroke="#704b56"/><rect x="1" y="1" width="998" height="258" rx="24" fill="url(#grid)"/>
+<path d="M50 42h30m-30 0v25m900 151h-30m30 0v-25" fill="none" stroke="#ffad76" stroke-width="2" opacity=".9"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace"><text x="75" y="82" fill="#ffb77d" font-size="18" letter-spacing="4">PERSONAL WORKSPACE</text><text x="72" y="158" fill="#fff5ed" font-size="78" font-weight="750" letter-spacing="7">ECHO</text><text x="77" y="205" fill="#f4d0c8" font-size="22">Build things worth keeping.</text></g>
+<g transform="translate(803 130)" fill="none"><circle r="88" stroke="#fba689" opacity=".25" stroke-dasharray="3 6"/><circle r="75" stroke="#fba689" opacity=".22"/><path d="M0-75A75 75 0 0 1 75 0m-75 75A75 75 0 0 1-75 0" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/><path d="M27-17H-23M19 0H-23M27 17H-23" stroke="#ffcb83" stroke-width="5" stroke-linecap="round"/><circle r="47" stroke="#fd7e6b" opacity=".3"/><circle cx="75" r="4" fill="#ffc470"/><circle cx="-75" r="4" fill="#ff806d"/></g>
+</svg>
